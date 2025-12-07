@@ -1,0 +1,107 @@
+/* Genel Stil Resetleme */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7fa; /* Açık Gri/Mavi Arka Plan */
+    color: #333;
+}
+
+/* Ana Konteyner */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    min-height: 100vh;
+}
+
+/* Başlık ve Markalama */
+.header-title {
+    color: #3f51b5; /* Indigo Mavi */
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* Buton Temel Stili */
+button {
+    cursor: pointer;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background-color 0.2s, transform 0.1s;
+    border: none;
+    padding: 8px 15px;
+    font-size: 14px;
+}
+button:hover {
+    transform: translateY(-1px);
+}
+
+/* Ana Buton (Connect Wallet) */
+.btn-primary {
+    background-color: #4caf50; /* Yeşil */
+    color: white;
+}
+.btn-primary:hover {
+    background-color: #388e3c;
+}
+
+/* Sekme Butonları */
+.tab-button {
+    padding: 12px 25px !important;
+    border-radius: 0;
+    border-bottom: 3px solid transparent;
+    background-color: #f0f4f8;
+    color: #555;
+    font-size: 14px;
+}
+.tab-button.active {
+    background-color: #ffffff;
+    color: #3f51b5;
+    border-bottom: 3px solid #3f51b5;
+    font-weight: 700;
+}
+
+/* Input Alanları */
+input[type="text"], input[type="number"] {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 10px;
+    transition: border-color 0.2s;
+}
+input[type="text"]:focus, input[type="number"]:focus {
+    border-color: #3f51b5;
+    outline: none;
+}
+
+/* Boost/Donate Butonları */
+.btn-boost {
+    background-color: #ff9800; /* Amber */
+    color: white;
+}
+.btn-donate {
+    background-color: #00bcd4; /* Turkuaz */
+    color: white;
+}
+.btn-follow {
+    background-color: #e0e0e0;
+    color: #333;
+    border: 1px solid #ccc;
+}
+.btn-follow:hover {
+    background-color: #ccc;
+}
+
+/* ProWallet ve Profil Görünümü */
+.profile-card {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 10px;
+    background-color: white;
+}
+.prowallet-rank {
+    background-color: #fff3e0; /* Hafif Amber Arka Plan */
+    font-weight: 700;
+}
